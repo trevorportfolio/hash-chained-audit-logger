@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# SQLite database (runtime artifact)
+audit.db
+
+# JSONL or log files
+audit_log.jsonl
+
+# pytest cache
+.pytest_cache/
+
+# Venvs
+venv/
+.env/
+.venv/
+
+# VSCode settings
+.vscode/
