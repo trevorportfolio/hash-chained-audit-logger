@@ -12,8 +12,8 @@ def main():
         DB_PATH.unlink()
 
     print_header("1. Logging two normal events")
-    e1 = log_event("user:trevor", "LOGIN_SUCCESS", "web-console", "AUTH")
-    e2 = log_event("user:trevor", "ROLE_ASSIGNED", "aws-iam", "IAM")
+    e1 = log_event("user:john", "LOGIN_SUCCESS", "web-console", "AUTH")
+    e2 = log_event("user:john", "ROLE_ASSIGNED", "aws-iam", "IAM")
     print("Event 1:", e1)
     print("Event 2:", e2)
 
